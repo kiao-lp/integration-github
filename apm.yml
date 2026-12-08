@@ -1,0 +1,9 @@
+{
+  "name": "courtier-github",
+  "version": "0.1.0",
+  "description": "Client du courtier HTTP pour github",
+  "targets": [
+    "codex",
+    "claude"
+  ]
+}
